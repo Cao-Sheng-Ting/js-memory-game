@@ -1,5 +1,7 @@
 # 翻牌遊戲
 
+線上版：https://cao-sheng-ting.github.io/js-memory-game/
+
 以 HTML／CSS／原生 JavaScript 製作的翻牌記憶遊戲，共三關。
 
 - 開局先翻開 3 秒讓玩家記憶，之後蓋回開始配對
